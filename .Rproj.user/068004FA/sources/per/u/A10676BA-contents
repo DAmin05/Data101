@@ -1,0 +1,2 @@
+moody <- read.csv(moody.csv)
+head(moody)
